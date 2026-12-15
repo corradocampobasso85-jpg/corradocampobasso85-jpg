@@ -15,5 +15,5 @@ Appassionato di elettronica pratica, microcontrollori, sensoristica, attuatori e
 - **Operatività:** Precisione, controllo, logistica e gestione materiali (patentino carrelli industriali), disponibilità su turni o trasferte tra Bari e Modugno.
 
 ## 🔗 Contatti e profili
-- **LinkedIn:** *(inserisci qui il link al tuo profilo LinkedIn)*
+- **LinkedIn:** *(https://www.linkedin.com/feed/update/urn:li:activity:7538624652173250561/)*
 - **Email:** corradocampobasso85@gmail.com
