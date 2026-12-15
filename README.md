@@ -1,16 +1,19 @@
-## Hi there 👋
+# Ciao, sono Corrado Campobasso 👋
 
-<!--
-**corradocampobasso85-jpg/corradocampobasso85-jpg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Perito in Elettronica e Telecomunicazioni e Tecnico dell'Automazione dei Processi Produttivi (Bari), con esperienza su impianti automatizzati, collaudi, manutenzione e gestione materiali/logistica.  
+Appassionato di elettronica pratica, microcontrollori, sensoristica, attuatori e logiche di controllo.
 
-Here are some ideas to get you started:
+## 🚀 Progetti in evidenza
+- **[arduino-nano-6-led-alternati.](https://github.com/corradocampobasso85-jpg/arduino-nano-6-led-alternati./)** – Sequenziamento di 6 uscite digitali (`D2`–`D7`) su **Arduino Nano** in C++ con alternanza a gruppi (1-3-5 e 2-4-6) e temporizzazione a 400 ms, dimostrata in video e propedeutica al pilotaggio tramite relè.
+- **Rilevatore di gas con sensore MQ** – Lettura del sensore, test di funzionamento e logica di segnalazione con Arduino.
+- **Comunicazione seriale tra Arduino** – Scambio dati e coordinamento tra schede.
+- **In preparazione** – Automazione con **Arduino Nano** e moduli relè per un presepe d'epoca.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Competenze e ambiti
+- **Elettronica e controllo:** Programmazione C++ per Arduino, sensori, attuatori, moduli relè, cablaggi, schemi e test di collaudo.
+- **Automazione e impianti:** Logiche di controllo, impianti elettrici/civili, manutenzione, documentazione tecnica e approccio Tecnologie 4.0.
+- **Operatività:** Precisione, controllo, logistica e gestione materiali (patentino carrelli industriali), disponibilità su turni o trasferte tra Bari e Modugno.
+
+## 🔗 Contatti e profili
+- **LinkedIn:** *(inserisci qui il link al tuo profilo LinkedIn)*
+- **Email:** corradocampobasso85@gmail.com
